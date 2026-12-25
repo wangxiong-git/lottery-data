@@ -1,14 +1,21 @@
 {
   "code": "3d",
-  "updatedAt": "2026-12-25 03:36:25",
+  "updatedAt": "2026-12-26 03:23:30",
   "latest": {
-    "openCode": "9,5,2",
+    "openCode": "3,5,3",
     "code": "fc3d",
-    "expect": "2026344",
+    "expect": "2026345",
     "name": "福彩3D",
-    "time": "2026-12-24 21:15:00"
+    "time": "2026-12-25 21:15:00"
   },
   "data": [
+    {
+      "openCode": "3,5,3",
+      "code": "fc3d",
+      "expect": "2026345",
+      "name": "福彩3D",
+      "time": "2026-12-25 21:15:00"
+    },
     {
       "openCode": "9,5,2",
       "code": "fc3d",
